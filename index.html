@@ -1,80 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment 1 - </title>
-</head>
-<body>
-    <header>
-        <nav>
-            <img src = "" alt = "logo" class = "logo">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-            <div>
-                <a href="#home">home</a>
-                <a href="#about">about</a>
-                <a href="#contact">contact</a>
-            </div>
-        </nav>
+    <title>andreyssl - Home</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="imgs/favicon.ico" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="container">
+        <a class="header_logo" href="index.html">
+          <img src="imgs/logo-thumbnail.png" alt="andreyssl logo" />
+        </a>
+
+        <ul>
+          <li><a class="active" href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
-
-
     <main>
-        <section class="homeeee" id="home">
-            <h2>Welcome to Andrey's website</h2>
+      <section class="main-section">
+        <h1>Welcome to andreyssl</h1>
 
-            <p> 
-                Here you can find solution
-                for any of your problem. Welcome!
-                We are happy to help you
-            </p>
+        <p>
+          Simple solutions for everyday problems. We want to make things easier
+          for you.
+        </p>
 
+        <div class="main-section_action">
+          <button onclick="location.href = 'about.html'">Discover more</button>
+          <button onclick="location.href = 'contact.html'">Get in touch</button>
+        </div>
+      </section>
 
-            <div class="buttons">
-                <a href="#about" class="main_button">learn more</a>
-                <a href="#contact" class="contact_button">contact</a>
-            </div>
-        </sections>
+      <section class="features container">
+        <h2>What we offer</h2>
+        <p>Four reasons to choose us.</p>
 
+        <div class="features_container">
+          <article>
+            <i class="fa-solid fa-laptop"></i>
+            <h3>Technology</h3>
+            <p>Useful digital solutions for your everyday life.</p>
+          </article>
 
-                <section class="features" id="about">
+          <article>
+            <i class="fa-solid fa-clock"></i>
+            <h3>Save time</h3>
+            <p>Get things done without wasting your time.</p>
+          </article>
 
-            <h2>Our Features</h2>
-            <p>Here are some of the services we offer.</p>
+          <article>
+            <i class="fa-solid fa-comments"></i>
+            <h3>Communication</h3>
+            <p>Feel free to contact us if you have any questions.</p>
+          </article>
 
-            <div class="cards">
-
-                <article class="card">
-                    <img src="images/1.png" alt="Payment">
-                    <h3>Easy Payment</h3>
-                    <p>Make payments quickly and easily.</p>
-                </article>
-
-                <article class="card">
-                    <img src="images/2.png" alt="Accessibility">
-                    <h3>Accessibility</h3>
-                    <p>Our website is simple and easy to use.</p>
-                </article>
-
-                <article class="card">
-                    <img src="images/3.png" alt="Support">
-                    <h3>Support</h3>
-                    <p>We are here to help you when needed.</p>
-                </article>
-
-                <article class="card">
-                    <img src="images/4.png" alt="Security">
-                    <h3>Security</h3>
-                    <p>We care about keeping your data safe.</p>
-                </article>
-            </div>
-        </section>
+          <article>
+            <i class="fa-solid fa-shield"></i>
+            <h3>Privacy</h3>
+            <p>Your personal information matters to us.</p>
+          </article>
+        </div>
+      </section>
     </main>
 
-    <footer id="contact">
-        <p>Thank you for visiting my website</p>
+    <footer class="footer">
+      <p>Thank you for visiting my website!</p>
+      <p>andreyssl &copy; 2026</p>
     </footer>
-    
-</body>
+  </body>
 </html>
