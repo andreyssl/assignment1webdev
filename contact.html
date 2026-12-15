@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>andreyssl - Contact</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="imgs/favicon/favicon.ico" />
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="container">
+        <a class="header_logo" href="index.html">
+          <img src="imgs/logo-thumbnail.png" alt="andreyssl logo" />
+        </a>
+
+        <button class="header__toggle-btn" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="contact container">
+        <h2>Get in touch</h2>
+
+        <div class="contact_container">
+          <form>
+            <label for="fname">First name:</label><br />
+            <input
+              type="text"
+              id="fname"
+              name="fname"
+              placeholder="Your first name"
+              required
+            /><br />
+
+            <label for="lname">Last name:</label><br />
+            <input
+              type="text"
+              id="lname"
+              name="lname"
+              placeholder="Your last name"
+              required
+            /><br />
+
+            <label for="email">Email:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Your email"
+              required
+            /><br />
+
+            <label for="msg">Your message:</label><br />
+            <textarea
+              id="msg"
+              name="msg"
+              cols="30"
+              rows="8"
+              placeholder="Write your message here"
+              required
+            ></textarea
+            ><br />
+
+            <button type="submit">Send message</button>
+          </form>
+
+          <iframe
+            src="https://maps.google.com/maps?q=Paris,France&z=12&output=embed"
+            width="600"
+            height="450"
+            style="border: 0"
+            title="Map of Paris"
+            loading="lazy"
+          >
+          </iframe>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Thank you for visiting my website!</p>
+      <p>andreyssl &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
